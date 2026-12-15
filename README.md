@@ -136,6 +136,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
+- **[PolyTrackers](https://polytrackers.com/)**: Copy [graded Polymarket traders](https://polytrackers.com/polymarket-trader-grade) or test trades with a $10,000 paper wallet. Agents can [compare current sportsbook consensus](https://polytrackers.com/docs/api#sportsbook-gap-scanner) with the Polymarket price for their order size after fees on supported sports markets.
+  Live orders require wallet funding and authorization; encrypted trading credentials are stored and orders signed on the server.
+  - **Best for:** checking a trader’s historical entries with a [copy backtest](https://polytrackers.com/polymarket-trader-grade) that includes fees and slippage.
+  - **Team:** [PolyTrackers LLC](https://polytrackers.com/terms).
+  - **Pricing:** Free; Pro $19/mo; Elite $49/mo; real taker fee 0.25%, maker 0%; venue fees separate.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
 - **[Kreo](https://enter.kreo.app/)**: Telegram- and web-based non-custodial copy-trading tool for Polymarket and Kalshi wallets.
   Sub-3-second execution and insider-flow alerts.
   - **Best for:** traders who want fast wallet-copying without a subscription.
