@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 92 (+14 since last update) | 8 | 52 (+13 since last update) | 1,274 |
+| 93 (+15 since last update) | 8 | 53 (+14 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
