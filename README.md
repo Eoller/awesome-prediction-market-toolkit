@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 91 (+13 since last update) | 8 | 51 (+12 since last update) | 1,274 |
+| 92 (+14 since last update) | 8 | 52 (+13 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -623,7 +623,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Polymarket books start 21 Feb 2026 and Kalshi books 27 Sep 2026; Kalshi trades go back to June 2021.
   - **Best for:** rebuilding exactly what the order book looked like at any past moment.
   - **Team:** built and run solo, self-disclosed rather than anonymous.
-  - **Pricing:** paid, from $29/mo per venue ([pricing](https://tickfoundry.com/pricing)); a sample day downloads with no sign-up.
+  - **Pricing:** paid, from $29/mo per venue ([pricing](https://tickfoundry.com/pricing)); a free account gets one sample day per venue, no card.
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
@@ -811,6 +811,11 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Site down as of December 2026 (the deployment is paused by its owner); left here for reference, not as a live recommendation.
   - **Team:** not publicly listed.
   - **Added:** Aug 2026 · **Removed:** Dec 2026 (site down).
+
+- **[Operator Lab Diagnostics](https://github.com/Tradelord223/operator-lab-diagnostics)**: Read-only Python CLI that flagged Kalshi order books too thin to fill and checked whether fee-adjusted prices across an event added up.
+  Sunset by its developer in December 2026 (left here for reference, not as a live recommendation).
+  - **Team:** not publicly listed (open-source repo under Tradelord223).
+  - **Added:** Dec 2026 · **Removed:** Dec 2026 (project sunset).
 
 [↑ Back to top](#top)
 
