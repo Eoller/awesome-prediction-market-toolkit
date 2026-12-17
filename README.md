@@ -375,6 +375,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Dissonance.fi](https://dissonance.fi/)**: Matches the same event across Kalshi, Polymarket, Limitless and other venues and flags price gaps after fees and order-book depth.
+  Free real-time Telegram alerts with a 6h per-pair cooldown; Pro adds the full signal feed, API and WebSocket.
+  - **Best for:** seeing cross-venue gaps as they open without watching several order books.
+  - **Team:** not publicly listed.
+  - **Pricing:** free Telegram feed; Pro $19 / 30 days ($9 through Dec) or $24 / 90 days, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
