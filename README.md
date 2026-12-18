@@ -604,6 +604,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Whale Receipts](https://whalereceipts.com/)**: Logs every $5K+ Polymarket trade with the trader's all-time P&L and how their past big trades settled, wins and losses, through a free website, Discord alerts and a JSON API.
+  Read-only: public data only, never connects a wallet, holds keys or places trades. Free alerts run 20 minutes late.
+  - **Best for:** checking a whale's real track record before following one of their trades.
+  - **Team:** not publicly listed; independent, not affiliated with Polymarket.
+  - **Pricing:** free site and delayed alerts; Premium $5/mo or $40/yr ([pricing](https://whalereceipts.com/premium)); API $29/mo.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
