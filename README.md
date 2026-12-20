@@ -804,6 +804,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Dec 2026
 
+- **[TerryCalls](https://terrycalls.com/)**: Follow Terry, an automated agent, and its live calls on Polymarket US Bitcoin Up/Down markets (5-minute, 15-minute and 1-hour), with a free fee and break-even calculator and settlement guide. Not affiliated with Polymarket or Kalshi.
+  Every call is logged publicly, right and wrong ([record](https://terrycalls.com/calls)). Also has an API and MCP server with a free tier.
+  - **Best for:** following an automated agent's live Bitcoin Up/Down calls and checking a trade's fee, cost and break-even price before placing it.
+  - **Team:** not publicly listed.
+  - **Pricing:** calls, calculator and guides free; API and MCP free tier, paid from $5 ([details](https://terrycalls.com/developers)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
