@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 98 (+20 since last update) | 8 | 58 (+19 since last update) | 1,274 |
+| 99 (+21 since last update) | 8 | 59 (+20 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -613,12 +613,12 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 - **[PrognosX](https://prognosx.com/en/)**: Sports analytics for Polymarket: track large pre-match trades and review wallet history. Paid Pro and Ultra plans include sports picks; Ultra adds late-bet alerts. See the [public record](https://prognosx.com/en/record), including losses.
-  Free public pages; Pro adds the whale's side before the match and Telegram alerts. Not a bookmaker, 18+, no profit promises.
+  Free public pages; Pro adds the whale's side before the match and Telegram alerts. Not a bookmaker, 18+.
   - **Best for:** seeing which sports bettors on Polymarket move big money before kick-off, with a per-wallet record instead of bet size alone.
-  - **Team:** not publicly listed
-  - **Pricing:** [plans](https://prognosx.com/en/pricing) — free tier; Pro $9/month or $59/year, Ultra $19/month; no auto-renewal, 7-day refund on the first payment.
+  - **Team:** not publicly listed.
+  - **Pricing:** free tier; Pro $9/month or $59/year, Ultra $19/month; no auto-renewal, 7-day refund on the first payment ([pricing](https://prognosx.com/en/pricing)).
   - **Phase:** live.
-  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
